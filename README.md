@@ -17,6 +17,7 @@ Repository layout (top-level folders):
 - `SIM800L/`: SIM800L GSM module test sketch with comprehensive wiring diagrams and troubleshooting guide.
 - `SIM900/`: SIM900 GSM/GPRS shield test sketch with power-up sequence and configuration options.
 - `Soil-Moisture-Temperature-EC-Sensor/`: Soil sensor test sketch.
+- `SX1278/`: 433MHz SX1278/Ra-02 LoRa sender and receiver examples with wiring guide.
 - `Turbidity Sensor/`: Turbidity sensor test sketch with NTU measurement and calibration guide.
 - `dht11/`: DHT11 temperature/humidity sensor example and schematics.
 - `laser-sensor/`: Laser receiver/detection module example.
